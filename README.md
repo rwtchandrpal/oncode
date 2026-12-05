@@ -1,4 +1,4 @@
-# Oncode
+# Oncode     [![Live Demo](https://img.shields.io/badge/Visit-Website-blue?style=for-the-badge)](https://oncode-self.vercel.app)
 
 A online coding platform for practicing interview problems: solve the Blind 75 in C++ or Java in the browser, run your code against real tests, and get hints from an AI tutor.
 
@@ -11,14 +11,6 @@ A online coding platform for practicing interview problems: solve the Blind 75 i
 ![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)
 ![Judge0](https://img.shields.io/badge/Judge0-CE%201.13.1-5C2D91)
 
-
-
-
-<p align="center">
-  <a href="https://oncode-self.vercel.app">
-    <img src="https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge" alt="Live Demo" />
-  </a>
-</p>
 
 
 ## Screenshots
